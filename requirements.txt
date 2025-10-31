@@ -1,0 +1,20 @@
+streamlit>=1.37.0
+python-dotenv>=1.0.1
+numpy>=1.24.0
+Pillow>=10.3.0
+tqdm>=4.66.0
+decord>=0.6.0; platform_system != 'Windows'  # optional, may fail on some Windows setups
+opencv-python-headless>=4.9.0.80
+moviepy>=1.0.3
+transformers>=4.46.3
+accelerate>=0.30.0
+sentencepiece>=0.1.99
+
+# Note: PyTorch is intentionally not pinned/installed here because it depends on your CUDA version.
+# Please install torch/torchvision/torchaudio following official instructions:
+# https://pytorch.org/get-started/locally/
+# Example: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# Optional but recommended for better performance:
+# flash-attn>=2.5.0  # Install separately if you have CUDA and want faster inference
+

@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+.venv311/
+venv/
+ENV/
+env/
+
+# Streamlit
+.streamlit/
+
+# Uploads and temporary files
+uploads/
+*.tmp
+*.temp
+
+# Model cache (HuggingFace)
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
